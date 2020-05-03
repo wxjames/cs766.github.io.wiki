@@ -59,7 +59,7 @@ Finally, the Levenshtein accuracy for each video is computed separately and the 
 [[T4.PNG]]
 
 ## 5. Conclusions
-This paper presents the application of the novel two-model hierarchical architecture which was proposed by Köpüklü et al., (2019) for recognizing hand gestures in the construction field. A new dataset of hand signals for guiding tower cranes is created. The real-time recognition for hand signals of workers on construction site is conducted and the prediction results achieve satisfying performances.
+This paper presents the application of the novel two-model hierarchical architecture which was proposed by Köpüklü et al. (2019) for recognizing hand gestures in the construction field. A new dataset of hand signals for guiding tower cranes is created. The real-time recognition for hand signals of workers on construction site is conducted and the prediction results achieve satisfying performances.
 
 As for the future work, I will continue to expand the hand signal dataset and improve the detection and classification architecture for better recognition accuracies.
 ## 6. References
