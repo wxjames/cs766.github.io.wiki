@@ -72,6 +72,7 @@ As for the future work, I will continue to expand the hand signal dataset and im
 * Hagan, P. E., Montgomery, J. F., & O'Reilly, J. T. (Eds.). (2015). Accident prevention manual for business & industry: engineering & technology. National Safety Council.
 * He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. In Proceedings of the IEEE conference on computer vision and pattern recognition (pp. 770-778).
 * IONAPEX, 2013. Safety Talk Report. http://www.ionapex.com/safety-talks/all-topics/mistaken-signals.shtml.
+* Köpüklü, O., Gunduz, A., Kose, N., & Rigoll, G. (2019, May). Real-time hand gesture detection and classification using convolutional neural networks. In 2019 14th IEEE International Conference on Automatic Face & Gesture Recognition (FG 2019) (pp. 1-8). IEEE.
 * Kumar, Pradeep, et al. "A multimodal framework for sensor based sign language recognition." Neurocomputing 259 (2017): 21-38.
 * Li, Gang, et al. "Sparsity-driven micro-Doppler feature extraction for dynamic hand gesture recognition." IEEE Transactions on Aerospace and Electronic Systems 54.2 (2017): 655-665.
 * Lu, Wei, Zheng Tong, and Jinghui Chu. "Dynamic hand gesture recognition with leap motion controller." IEEE Signal Processing Letters 23.9 (2016): 1188-1192.
