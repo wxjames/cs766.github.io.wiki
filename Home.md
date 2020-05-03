@@ -41,7 +41,7 @@ The dataset splits are created by distinct subjects with ratio 3:1:1 of training
 
 As for the parameter settings of the detector, ResNet-10 with input size of 8-frames is trained. The learning rate is 0.1 and batch size is 8. Finally, the test accuracy of the model achieves 98.8%.
 
-To train the classifier, ResNeXt-101 with input size of 32-frames is selected. The model is pre-trained on Jester dataset to avoid over-fitting. I use stochastic gradient descent (SGD) with Nesterov momentum = 0.9, damping factor =0.9, and weight decay = 0.001 as optimizer. After pre-training on Jester dataset, the learning rate is started with 0.01, and divided by 10 at 10th and 25th epochs. The test accuracy achieves 98.0% eventually.
+To train the classifier, ResNeXt-101 with input size of 32-frames is selected. The model is pre-trained on Jester dataset to avoid under-fitting. I use stochastic gradient descent (SGD) with Nesterov momentum = 0.9, damping factor =0.9, and weight decay = 0.001 as optimizer. After pre-training on Jester dataset, the learning rate is started with 0.01, and divided by 10 at 10th and 25th epochs. The test accuracy achieves 98.0% eventually.
 ### 4.3 Real time detection and classification results
 Table 3 shows real time classification results for sample video data. It can be seen that the predicted hand signal sequence is consistent with actual hand signal sequence. These five hand signals are detected at frame 107, 221, 322, 419, 510, separately, which are all late detections. The probabilities for each detected hand signals are 0.480, 0.553, 0.737, 0.564, 0.492, respectively. 
 
